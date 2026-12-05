@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Imperial Encyclopaedia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/encyclopaedia.css">
+</head>
+<body>
+<header class="desk-head">
+  <a class="mast" id="home" href="#" title="The front of the work">The Imperial Encyclopaedia<small>Fourteenth edition, London, 1970</small></a>
+  <div class="finder">
+    <label class="srch"><span class="vh">Search the encyclopaedia</span><input id="q" type="search" placeholder="Search the encyclopaedia" autocomplete="off" spellcheck="false"></label>
+    <button id="toc-toggle" class="dbtn" type="button" aria-expanded="false" aria-controls="toc">Content Map</button>
+  </div>
+</header>
+<div id="shelfbox"></div>
+<nav id="toc" class="toc" aria-label="Contents by subject" hidden=""></nav>
+<div id="trail" class="trail" hidden=""><button class="dbtn" type="button" id="back"></button></div>
+<main id="stack" aria-live="polite"></main>
+<nav id="pn" class="pn" aria-label="Previous and next articles"></nav>
+<dialog class="lb" id="lb" aria-label="Enlarged figure">
+  <button class="lb-close" type="button">Close</button>
+  <img alt="">
+  <p></p>
+</dialog>
+<dialog class="atlasv" id="av" aria-label="Map viewer">
+  <div class="av-port" role="img" aria-label="Political map of the world, 1970"><div class="av-world"><img class="av-base" alt="" draggable="false"><div class="av-tiles"></div></div></div>
+  <div class="av-status" aria-live="polite">Loading the map…</div>
+  <div class="av-bar"><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit">Fit</button><button type="button" data-z="close">Close</button></div>
+</dialog>
+<script src="data/articles.js"></script>
+<script src="data/images.js"></script>
+<script src="js/core.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/catalogue.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/render.js"></script>
+<script src="js/tables.js"></script>
+<script src="js/atlas.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
